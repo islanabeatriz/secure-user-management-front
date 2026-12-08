@@ -1,59 +1,34 @@
 # Dependencies
-node_modules
-
-# Logs
-pnpm-debug.log*
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
+node_modules/
 
 # Build outputs
-dist
-dist-ssr
+dist/
+dist-ssr/
+build/
+.cache/
+
+# Logs
+logs/
+*.log
 
 # Editor directories and files
 .vscode/
 .idea/
 *.suo
-*.ntvs*
-*.njsproj
-*.sln
+*.sw?
 
 # Local environment variables
-.env
-.env.local
-.env.*.local
+.env*
+!.env.example
 
-# Vite dev server temp files
+# Vite / TypeScript temp files
 .vite/
-vite.config.js.timestamp-*
-vite.config.ts.timestamp-*
-
-# TypeScript temp files
+vite.config.*.timestamp-*
 *.tsbuildinfo
 
-# macOS / Windows / Linux system files
+# OS files
 Thumbs.db
 .DS_Store
 
 # Testing
-coverage
-
-node_modules/
-dist/
-build/
-.cache/
-.env*
-vite.config.*.timestamp-*
-*-debug.log*
-logs/
-*.log
-.claude-replay.*
-.tmp-*
-/.figma/design-context/
-# Platform-managed agentplat state, not project source. In the
-# client-initiated single-repo workspace layout (make's `Path: "."` spec) the
-# repo root IS the workspace root, so these land inside this repo rather than
-# beside it.
-/.plugins/
-/.opencode-skills/
+coverage/
